@@ -1555,7 +1555,7 @@ This project demonstrates **intelligence compounding** - Week 1 investment in sk
 ## 🏗️ Project Structure
 
 ```
-ai-book/
+robix/
 ├── .claude/
 │   ├── skills/        # 7 reusable skills
 │   └── agents/        # 4 autonomous agents

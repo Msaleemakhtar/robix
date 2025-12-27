@@ -1,0 +1,85 @@
+# Distribution packages
+dist/
+build/
+*.skill
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+package-lock.json
+
+# Frontend build
+frontend/build/
+frontend/.docusaurus/
+frontend/.cache/
+
+# Backend
+backend/.env
+backend/__pycache__/
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Specification artifacts (optional - uncomment if you don't want to track)
+# .specify/
+# specs/
+# history/
